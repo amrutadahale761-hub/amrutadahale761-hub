@@ -41,6 +41,7 @@ I'm currently pursuing **C-DAC's Embedded System Design (ESD) program in Bangalo
 
 ### Languages
 <p>
+  <img src="https://img.shields.io/badge/Embedded_C-0D1117?style=for-the-badge&logo=c&logoColor=00599C&labelColor=0D1117"/>
   <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=F5A623"/>
   <img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=F5A623"/>
   <img src="https://img.shields.io/badge/Python_(basic)-0D1117?style=for-the-badge&logo=python&logoColor=2DD4BF"/>
