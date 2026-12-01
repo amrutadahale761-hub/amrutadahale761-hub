@@ -123,7 +123,7 @@ Shital A. Barahate, Yogesh R. Shinde, Sakshi V. Bhusare, **Amruta G. Dahale**, V
 
 An eye-tracking-based driver drowsiness monitoring and alert system using blink rate, eye closure duration, **PERCLOS** and **Eye Aspect Ratio (EAR)**, targeted at smart vehicles and ADAS.
 
-📎 [Read the paper]([https://github.com/amrutadahale761-hub/driver-fatigue-monitoring](https://www.riverpublishers.com/pdf/ebook/chapter/RP_9788743817109C130.pdf)) &nbsp;·&nbsp; 🔗 DOI / venue: *to be added*
+📎 [Read the paper]((https://www.riverpublishers.com/pdf/ebook/chapter/RP_9788743817109C130.pdf)) &nbsp;·&nbsp; 🔗 DOI / venue: *to be added*
 
 ---
 
